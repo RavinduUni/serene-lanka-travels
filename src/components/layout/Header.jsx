@@ -231,6 +231,7 @@ export default function Header() {
 
           {/* Mobile controls */}
           <div className="flex items-center gap-2 lg:hidden">
+            <LanguageSwitcher compact />
             <button
               type="button"
               onClick={() => setOpen(true)}
@@ -297,7 +298,6 @@ export default function Header() {
 
           {/* Drawer footer CTAs */}
           <div className="grid gap-3 border-t border-brand-line p-5">
-            <LanguageSwitcher mobile />
             <Button href="/tailor-made-tours" className="w-full">
               Plan My Trip
             </Button>
